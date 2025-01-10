@@ -18,26 +18,22 @@ DVD-asema | `M:\lnx\Debian\debian-12.7.0-amd64-netinst.iso`
 ## Miten luodaan virtuaalikone Hyper-V:ssä:
 
 ![Miten aloitetaan](https://github.com/user-attachments/assets/1ef96acb-2a0d-44e4-8ec0-1a253f163fc9)
-> Valitaan **New** ja **Virtual Machine**.
-
+Valitaan **New** ja **Virtual Machine**.
 ***
 
 ![Nimi ja lokaatio](https://github.com/user-attachments/assets/814c3cda-b7cf-418a-a63e-b48738945296)
 
 Nimetään virtuaalikone (1), valitaan **Store the virtual machine in a different location (2)**, valitaan tallennuslokaatio, (3), <sub>*(tässä kannattaa luoda uusi kansio samalla nimellä kuin luotu kone)</sub>*, mennään next:llä eteenpäin (4).
-
 ***
 
 ![Generaatio](https://github.com/user-attachments/assets/043cdad0-ea78-411f-b70d-bc0396ccad9e)
 
 Nykyaikaiset käyttöjärjestelmät kannattaa määritellä 2. sukupolven virtuaalikoneiksi (Generation 2).
-
 ***
 
 ![Muisti](https://github.com/user-attachments/assets/79fa7a54-10fd-44be-87f0-0f69a4f51a8e)
 
 Määritellään tarvittavan keskusmuistin minimimäärä ja mahdollistetaan dynaamisnen muistin kasvatus. Tarkista aina asennettavan järjestelmän dokumentaatiosta minimivaatimukset tai suositukset.
-
 ***
 
 ![Verkko](https://github.com/user-attachments/assets/09302852-d32f-42ac-833f-96e0a3b4e8a3)
@@ -54,3 +50,12 @@ Virtuaalikoneelle määritellään kiintolevy, tälle on eri mahdollisuuksia:
 2. Virtuaalikone voi käyttää aiemmin luotua levyä (2).
 3. Se voidaan luoda myöhemmin (3).
 > :warning: Oletuksena kiintolevyn koko on 127 GB, levyn koko OSTicket:lle voi olla esim. 20 GB.
+***
+
+![Asennusmedia](https://github.com/user-attachments/assets/357a7389-8030-496b-9283-5f59aad52db4)
+
+Lopuksi määritellään, mistä virtuaalikoneen käyttöjärjestelmän asennusmedia löytyy.
+1. Usein on järkevää valita myöhemmin tapahtuva asennus (1).
+2. Asennuksen voi myös tehdä oikealta DVD-asemalta tai ISO-tiedostosta (2).
+3. Levykkeeltä (3).
+4. Verkon asennuspalvelimelta (4).
