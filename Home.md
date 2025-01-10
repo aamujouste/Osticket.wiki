@@ -59,3 +59,13 @@ Lopuksi määritellään, mistä virtuaalikoneen käyttöjärjestelmän asennusm
 2. Asennuksen voi myös tehdä oikealta DVD-asemalta tai ISO-tiedostosta (2).
 3. Levykkeeltä (3).
 4. Verkon asennuspalvelimelta (4).
+***
+
+```
+Name: helpdesk.testi
+Generation: Generation 2
+Memory: 4096 MB
+Network: NatSwitch
+Hard Disk: D:\Hyper-V\helpdesk.testi\helpdesk.testi\Virtual Hard Disks\helpdesk.testi.vhdx (VHDX, dynamically expanding)
+Operating System: Will be installed at a later time
+```
