@@ -13,3 +13,4 @@ Levytila | 20 GB
 Verkkoliitäntä | NATSwitch
 Secure Boot | Microsoft UEFI Certificate Authority
 Kiintolevy | Helpdesk.vhdx
+DVD-asema | `M:\lnx\Debian\debian-12.7.0-amd64-netinst.iso`
