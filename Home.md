@@ -73,3 +73,4 @@ Operating System: Will be installed at a later time
 
 ![Asetukset](https://github.com/user-attachments/assets/a2635b51-067b-4ff2-864b-867de116d99e)
 Mennään tekemään asetuksiin muutamia muutoksia. Halutun virtuaalikoneen pitää olla valittuna, jotta sen asetuksia pääsee muuttamaan.
+
