@@ -22,7 +22,7 @@ Valitaan **New** ja **Virtual Machine**.
 
 
 ![Nimi ja lokaatio](https://github.com/user-attachments/assets/814c3cda-b7cf-418a-a63e-b48738945296)
-Nimetään virtuaalikone (1), valitaan **Store the virtual machine in a different location (2)**, valitaan tallennuslokaatio, (3), <sub>*(tässä kannattaa luoda uusi kansio samalla nimellä kuin luotu kone)*, mennään next:llä eteenpäin (4).
+Nimetään virtuaalikone (1), valitaan **Store the virtual machine in a different location (2)**, valitaan tallennuslokaatio, (3), <sub>*(tässä kannattaa luoda uusi kansio samalla nimellä kuin luotu kone)</sub>*, mennään next:llä eteenpäin (4).
 
 
 ![Generaatio](https://github.com/user-attachments/assets/043cdad0-ea78-411f-b70d-bc0396ccad9e)
