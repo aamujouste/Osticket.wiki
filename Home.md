@@ -86,3 +86,15 @@ Muutetaan virtuaalikoneen boottaus-tapa **Microsoft UEFI Certificate Auhtority**
 ![Prosessorit](https://github.com/user-attachments/assets/28104900-1f5b-4788-8d60-e406a2679d1e)
 
 Muutetaan prosessorien määräksi 3.
+***
+
+![Lisätään DVD](https://github.com/user-attachments/assets/debf74cf-32ec-4439-87d1-16c178b29c3a)
+
+Lisätään DVD **Add Hardware** valikosta. Sieltä valitaan **SCSI Controller** ja pianetaan **Add**.
+
+![DVD](https://github.com/user-attachments/assets/f959afd4-0546-4d0a-9fa6-75b32211108d)
+Valitaan **DVD Drive** ja painetaan **Add**
+
+![Imagefile](https://github.com/user-attachments/assets/90dcc8fc-58a6-44f3-9235-88e01223a9f9)
+Lisätään haluttu Image file, joka löytyy **Browse**-nappia painamalla polusta `M:\lnx\Debian\debian-12.7.0-amd64-netinst.iso`
+***
