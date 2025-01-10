@@ -39,6 +39,7 @@ Valitaan tarkoitukseen soveltuva virtuaalikytkin.
 `NatSwitch` mahdollistaa sen, että virtuaalikoneelle on jokin muu kuin oikean verkon IP-osoite. Kun kone liikennöi Internettiin, sen IP-osoitteen tilalle annetaan oikean koneen IP-osoite. `Default Switch`-asetusta voi kokeilla, mikäli `NatSwitch`-asetuksella ei saa yhteyttä.
 
 ![Eri kiintolevyjen vaihtoehdot](https://github.com/user-attachments/assets/d26c9856-52c5-47c6-9751-7850caa0313f)
+
 Virtuaalikoneelle määritellään kiintolevy, tälle on eri mahdollisuuksia:
 1. Voidaan luoda samalla kuin virtuaalikone (1).
 2. Virtuaalikone voi käyttää aiemmin luotua levyä (2).
