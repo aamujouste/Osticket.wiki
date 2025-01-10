@@ -22,7 +22,7 @@ Valitaan **New** ja **Virtual Machine**.
 
 
 ![Nimi ja lokaatio](https://github.com/user-attachments/assets/814c3cda-b7cf-418a-a63e-b48738945296)
-Nimetään virtuaalikone (1), valitaan **Store the virtual machine in a different location (2)**, valitaan tallennuslokaatio, (3), '(tässä kannattaa luoda uusi kansio samalla nimellä kuin luotu kone)', mennään next:llä eteenpäin (4).
+Nimetään virtuaalikone (1), valitaan **Store the virtual machine in a different location (2)**, valitaan tallennuslokaatio, (3), *(tässä kannattaa luoda uusi kansio samalla nimellä kuin luotu kone)*, mennään next:llä eteenpäin (4).
 
 
 ![Generaatio](https://github.com/user-attachments/assets/043cdad0-ea78-411f-b70d-bc0396ccad9e)
@@ -34,4 +34,4 @@ Määritellään tarvittavan keskusmuistin minimimäärä ja mahdollistetaan dyn
 
 
 ![Verkko](https://github.com/user-attachments/assets/09302852-d32f-42ac-833f-96e0a3b4e8a3)
-Valitaan tarkoitukseen soveltuva virtuaalikytkin. `Bridged`-verkko mahdollistaa virtuaalikoneen kytkemisen suoraan todelliseen lähiverkkoon. Virtuaalikoneellle on silloin annettava oikeassa verkossa toimivat IP-asetukset. `NatSwitch` mahdollistaa sen, että virtuaalikoneelle on jokin muu kuin oikean verkon IP-osoite. Kun kone liikennöi Internettiin, sen IP-osoitteen tilalle annetaan oikean koneen IP-osoite.
+Valitaan tarkoitukseen soveltuva virtuaalikytkin. `Bridged`-verkko mahdollistaa virtuaalikoneen kytkemisen suoraan todelliseen lähiverkkoon. Virtuaalikoneellle on silloin annettava oikeassa verkossa toimivat IP-asetukset. `NatSwitch` mahdollistaa sen, että virtuaalikoneelle on jokin muu kuin oikean verkon IP-osoite. Kun kone liikennöi Internettiin, sen IP-osoitteen tilalle annetaan oikean koneen IP-osoite. `Default Switch`-asetusta voi kokeilla, mikäli `NatSwitch`-asetuksella ei saa yhteyttä.
