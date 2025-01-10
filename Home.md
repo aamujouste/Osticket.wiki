@@ -71,6 +71,18 @@ Operating System: Will be installed at a later time
 ```
 ***
 
-![Asetukset](https://github.com/user-attachments/assets/a2635b51-067b-4ff2-864b-867de116d99e)
-Mennään tekemään asetuksiin muutamia muutoksia. Halutun virtuaalikoneen pitää olla valittuna, jotta sen asetuksia pääsee muuttamaan.
+## Asetusten korjaaminen
 
+![Asetukset](https://github.com/user-attachments/assets/a2635b51-067b-4ff2-864b-867de116d99e)
+
+Mennään tekemään asetuksiin muutamia muutoksia. Halutun virtuaalikoneen pitää olla valittuna, jotta sen asetuksia pääsee muuttamaan.
+***
+
+![Boottaus](https://github.com/user-attachments/assets/683ba6e3-4d91-4119-98e8-497f85dc669b)
+
+Muutetaan virtuaalikoneen boottaus-tapa **Microsoft UEFI Certificate Auhtority**:n
+***
+
+![Prosessorit](https://github.com/user-attachments/assets/28104900-1f5b-4788-8d60-e406a2679d1e)
+
+Muutetaan prosessorien määräksi 3.
