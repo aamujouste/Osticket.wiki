@@ -15,4 +15,10 @@ Secure Boot | Microsoft UEFI Certificate Authority
 Kiintolevy | Helpdesk.vhdx
 DVD-asema | `M:\lnx\Debian\debian-12.7.0-amd64-netinst.iso`
 
-![Nimi ja lokaatio](https://github.com/user-attachments/assets/fb8d382f-4d4a-4aa7-b499-05cca295a64b)
+## Miten luodaan virtuaalikone Hyper-V:ssä:
+
+![Miten aloitetaan](https://github.com/user-attachments/assets/1ef96acb-2a0d-44e4-8ec0-1a253f163fc9)
+
+https://i.imgur.com/brSxRvS.png
+
+Nimetään virtuaalikone (1), valitaan **Store the virtual machine in a different location (2)**, valitaan tallennuslokaatio (3), mennään next:llä eteenpäin (4).
