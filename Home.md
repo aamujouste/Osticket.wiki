@@ -15,4 +15,4 @@ Secure Boot | Microsoft UEFI Certificate Authority
 Kiintolevy | Helpdesk.vhdx
 DVD-asema | `M:\lnx\Debian\debian-12.7.0-amd64-netinst.iso`
 
-![image](https://github.com/user-attachments/assets/99728449-f16f-4919-bea0-4c3d2f8f6b3c)
+![image](https://github.com/user-attachments/assets/a00e0eac-c09b-44a6-a42e-bd6f0b232a12)
