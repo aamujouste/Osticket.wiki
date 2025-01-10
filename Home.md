@@ -10,4 +10,6 @@ Palvelupyyntöjen hallintajärjestelmä asennetaan **Debian 12**-virtuaalikonees
 RAM | 4 GB
 CPU/ydin | 3 kpl
 Levytila | 20 GB
-Verkkoliitäntä | NAT
+Verkkoliitäntä | NATSwitch
+Secure Boot | Microsoft UEFI Certificate Authority
+Kiintolevy | Helpdesk.vhdx
