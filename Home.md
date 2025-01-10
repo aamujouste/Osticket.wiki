@@ -18,8 +18,15 @@ DVD-asema | `M:\lnx\Debian\debian-12.7.0-amd64-netinst.iso`
 ## Miten luodaan virtuaalikone Hyper-V:ssä:
 
 ![Miten aloitetaan](https://github.com/user-attachments/assets/1ef96acb-2a0d-44e4-8ec0-1a253f163fc9)
-
 Valitaan **New** ja **Virtual Machine**.
-![Nimi ja lokaatio](https://github.com/user-attachments/assets/4de5163c-322b-4cfb-80c0-7c54c600ab06)
 
+![Nimi ja lokaatio](https://github.com/user-attachments/assets/4de5163c-322b-4cfb-80c0-7c54c600ab06)
 Nimetään virtuaalikone (1), valitaan **Store the virtual machine in a different location (2)**, valitaan tallennuslokaatio (3), mennään next:llä eteenpäin (4).
+
+![Generaatio](https://github.com/user-attachments/assets/043cdad0-ea78-411f-b70d-bc0396ccad9e)
+Nykyaikaiset käyttöjärjestelmät kannattaa määritellä 2. sukupolven virtuaalikoneiksi (Generation 2).
+
+![Muisti](https://github.com/user-attachments/assets/79fa7a54-10fd-44be-87f0-0f69a4f51a8e)
+Määritellään tarvittavan keskusmuistin minimimäärä ja mahdollistetaan dynaamisnen muistin kasvatus. Tarkista aina asennettavan järjestelmän dokumentaatiosta minimivaatimukset tai suositukset.
+
+![Verkko](https://github.com/user-attachments/assets/09302852-d32f-42ac-833f-96e0a3b4e8a3)
