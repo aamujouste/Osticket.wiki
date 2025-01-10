@@ -86,7 +86,7 @@ Mennään tekemään asetuksiin muutamia muutoksia. Halutun virtuaalikoneen pit�
 Muutetaan virtuaalikoneen boottaus-tapa **Microsoft UEFI Certificate Auhtority**:n
 ***
 
-![Prosessorit](https://github.com/user-attachments/assets/28104900-1f5b-4788-8d60-e406a2679d1e)
+![Prosessorit](https://github.com/user-attachments/assets/9cd3a75a-39bd-4b05-9944-386dc99de3d6)
 
 Laitetaan prosessorien määräksi 3.
 ***
@@ -99,7 +99,7 @@ Lisätään DVD **Add Hardware** valikosta. Sieltä valitaan **SCSI Controller**
 
 Valitaan **DVD Drive** ja painetaan **Add**
 
-![Imagefile](https://github.com/user-attachments/assets/90dcc8fc-58a6-44f3-9235-88e01223a9f9)
+![Imagefile](https://github.com/user-attachments/assets/4af188f0-f98e-422c-ae73-55ccc776eaa6)
 
 Lisätään haluttu Image file, joka löytyy **Browse**-nappia painamalla polusta: `M:\lnx\Debian\debian-12.7.0-amd64-netinst.iso`
 Tämän jälkeen voi painaa OK
