@@ -93,8 +93,11 @@ Muutetaan prosessorien määräksi 3.
 Lisätään DVD **Add Hardware** valikosta. Sieltä valitaan **SCSI Controller** ja pianetaan **Add**.
 
 ![DVD](https://github.com/user-attachments/assets/f959afd4-0546-4d0a-9fa6-75b32211108d)
+
 Valitaan **DVD Drive** ja painetaan **Add**
 
 ![Imagefile](https://github.com/user-attachments/assets/90dcc8fc-58a6-44f3-9235-88e01223a9f9)
-Lisätään haluttu Image file, joka löytyy **Browse**-nappia painamalla polusta `M:\lnx\Debian\debian-12.7.0-amd64-netinst.iso`
+
+Lisätään haluttu Image file, joka löytyy **Browse**-nappia painamalla polusta: `M:\lnx\Debian\debian-12.7.0-amd64-netinst.iso`
+Tämän jälkeen voi painaa OK
 ***
